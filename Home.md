@@ -18,5 +18,8 @@ The purpose of this project is to:
 * Has a one to many relationship between Player and PlayerList
 * Includes inheritance such as User which is an abstract class that Player inherits from
 
+## Technolgies used
+* Written in c# using Visual Studio 2022
+* Requires additional package (System.Text.Json)
 
  
