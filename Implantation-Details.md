@@ -9,6 +9,9 @@ It does by having method AddPLayer() which requires inputs from the user to decl
 ### UpdatePlayer
 UpdatePlayer() requires the user to specify the id of the Player they would like to update. The list is then searched to check for the Player, if found user prompted to enter new highScore and hoursPlayed which is then updated to the required Player.
 ### SearchList
-SearchList() prompts the user to specify 
+SearchList() prompts the user to specify if they want to search by id or username. If id, then SearchbyId is called which sorts the list using a merge sort and then uses a binary search to find the Player with required username. If username is specified, then SearchbyUsername is called which is almost identical except checks for usernames instead.
+### PrintList
+PrintList() Sorts the list using a merge sort with the highScore in descending order and prints the full list to the console
+
 
   
