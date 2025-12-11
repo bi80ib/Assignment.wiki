@@ -13,6 +13,10 @@ The purpose of this project is to:
  * Provide users with an experience that is easy to follow and understand
  
 ## Key Features
+* Includes interfaces such as IPlayerService which defines the methods for a list class
+* Includes multiple custom Exceptions such as OutOfRange
+* Has a one to many relationship between Player and PlayerList
+* Includes inheritance such as User which is an abstract class that Player inherits from
 
 
  
