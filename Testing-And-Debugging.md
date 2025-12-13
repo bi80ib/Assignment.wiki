@@ -1,4 +1,4 @@
 # Testing Methods
-To Test the solution, I used 5 unit tests with 4 testing the PlayerList Class and one testing the LoadFromFile method in JSonHelper. The tests tested adding a player to the list, trying to add a player to the list with a duplicate idea, updating an exisitng player, inputing an out of range value when searching the list, and trying to a load malformed Json file. These tests helped so errors within the solution, speciffically with how the error handling was structured.
+To Test the solution, I used 5 unit tests with 4 testing the PlayerList Class and one testing the LoadFromFile method in JSonHelper. The tests tested adding a player to the list, trying to add a player to the list with a duplicate idea, updating an existing player, inputting an out of range value when searching the list, and trying to a load malformed Json file. These tests helped so errors within the solution, specifically with how the error handling was structured.
 # Common Issues and Debug
-Common Issues encoutered when debuging were,  
+Common Issues encountered when debugging were : Testing the various Binary Search and Merge Sort algorithms when searching for a player, Making sure correct errors were being thrown and caught where necessary and making sure data was being correctly saved to the Json file when necessary. 
