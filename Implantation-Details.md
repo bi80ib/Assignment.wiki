@@ -16,7 +16,11 @@ PrintList() Sorts the list using a merge sort with the highScore in descending o
 ### JsonHelper
 Jsonhelper is a static class with two method ; Save and loading from a file. Saving to the file serilaises the data from a list into a Json file while loading deserilises the file to a list with suitable error handling.
 ### SearchandSorthelper
-SearchandSortHelper is another static method which includes Merge Sort and Binary Search methods. It include 3 Merge Sorts, MergeSortbyId, MergeSortbyUsername and MergeSortbyHighScoreDesc which perform a Merge Sort bases on their names. There are two Binary Searches, one for searching by id and the other for searching bu username 
+SearchandSortHelper is another static method which includes Merge Sort and Binary Search methods. It include 3 Merge Sorts, MergeSortbyId, MergeSortbyUsername and MergeSortbyHighScoreDesc which perform a Merge Sort bases on their names. There are two Binary Searches, one for searching by id and the other for searching by username.
+## Exceptions
+There are two Custom Exception Classes, being OutOfRange and InvalidInput. OutOfRange is for if the user inputs a value which is inside of specified range and InvalidInput is if user enters an input ( such as yes instead y) which is not valid.
+## Interfaces
+There is one custom interface, IPLayerService which is implented by PlayerList. It has the methods AddPlayer, SearchList, UpdatePlayer, PrintList. The idea of the interface is too allow for potential more lists created with different objects to keep a level of consistently. 
 
 
   
