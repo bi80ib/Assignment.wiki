@@ -21,6 +21,8 @@ SearchandSortHelper is another static method which includes Merge Sort and Binar
 There are two Custom Exception Classes, being OutOfRange and InvalidInput. OutOfRange is for if the user inputs a value which is inside of specified range and InvalidInput is if user enters an input ( such as yes instead y) which is not valid.
 ## Interfaces
 There is one custom interface, IPLayerService which is implented by PlayerList. It has the methods AddPlayer, SearchList, UpdatePlayer, PrintList. The idea of the interface is too allow for potential more lists created with different objects to keep a level of consistently. 
+## Logger
+The Logger class is a signleton data structure which has a private constructer and the class can only be called using getInstance(). The class also has a Log method which writes logs of the system actions to a text file
 
 
   
